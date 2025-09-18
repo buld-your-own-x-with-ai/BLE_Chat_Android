@@ -68,7 +68,7 @@ Key dependencies include:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/buld-your-own-x-with-ai/BLE_Chat_Android.git
+   git clone https://github.com/build-your-own-x-with-ai/BLE_Chat_Android.git
    ```
 
 2. Open the project in Android Studio
